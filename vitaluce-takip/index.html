@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vita Luce — Müşteri & Seans Takip</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">VL</div>
+      <div class="brand-text">
+        <h1>Vita Luce</h1>
+        <span>Müşteri &amp; Seans Takip</span>
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="dashboard">Pano</button>
+      <button class="tab" data-tab="clients">Müşteriler</button>
+      <button class="tab" data-tab="sessions">Seanslar</button>
+      <button class="tab" data-tab="payments">Ödemeler</button>
+      <button class="tab" data-tab="packages">Paketler</button>
+      <button class="tab" data-tab="followups">Takip</button>
+      <button class="tab" data-tab="reports">Raporlar</button>
+    </nav>
+    <div class="actions">
+      <button class="btn btn-ghost" id="btn-import">İçe Aktar</button>
+      <button class="btn btn-ghost" id="btn-export">Dışa Aktar</button>
+      <input type="file" id="file-import" accept=".json" hidden />
+    </div>
+  </header>
+
+  <main id="main"></main>
+
+  <!-- Modal container -->
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal">
+      <header><h2 id="modal-title">Düzenle</h2><button class="x" id="modal-close">&times;</button></header>
+      <div class="modal-body" id="modal-body"></div>
+      <footer>
+        <button class="btn btn-ghost" id="modal-cancel">İptal</button>
+        <button class="btn btn-primary" id="modal-save">Kaydet</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
